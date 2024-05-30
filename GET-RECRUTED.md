@@ -1,0 +1,1 @@
+Si vous voulez rejoindre veuillez envoyer Nom,Prénom,Date de naissance au rfoundation.contact@gmail.com
